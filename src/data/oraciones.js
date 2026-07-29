@@ -59,36 +59,48 @@ Venid, aclamemos al Señor,
 demos vítores a la Roca que nos salva;
 entremos a su presencia dándole gracias,
 aclamándolo con cantos.
+
 Se repite la antífona
+
 Porque el Señor es un Dios grande,
 soberano de todos los dioses:
 tiene en su mano las simas de la tierra,
 son suyas las cumbres de los montes;
 suyo es el mar, porque él lo hizo,
 la tierra firme que modelaron sus manos.
+
 Se repite la antífona
+
 Entrad, postrémonos por tierra,
 bendiciendo al Señor, creador nuestro.
 Porque él es nuestro Dios,
 y nosotros su pueblo,
 el rebaño que él guía.
+
 Se repite la antífona
+
 Ojalá escuchéis hoy su voz:
 «No endurezcáis el corazón como en Meribá,
 como el día de Masá en el desierto;
 cuando vuestros padres me pusieron a prueba
 y me tentaron, aunque habían visto mis obras.
+
 Se repite la antífona
+
 Durante cuarenta años
 aquella generación me asqueó, y dije:
 "Es un pueblo de corazón extraviado,
 que no reconoce mi camino;
 por eso he jurado en mi cólera
 que no entrarán en mi descanso."»
+
 Se repite la antífona
+
 Gloria al Padre, y al Hijo, y al Espíritu Santo.
 Como era en el principio, ahora y siempre,
 por los siglos de los siglos. Amén.
+
+Ant: Venid, adoremos a Cristo, Pastor supremo.
 `,
       himno: `Gracias, Señor, por la aurora;
 gracias por el nuevo día;
@@ -130,6 +142,8 @@ los fundaste para siempre.
 Gloria al Padre, y al Hijo, y al Espíritu Santo.
 Como era en el principio, ahora y siempre,
 por los siglos de los siglos. Amén.
+
+Ant: Me adelanto a la aurora pidiendo auxilio.
 ` },
         { antifona: `Mi fuerza y mi poder es el Señor, él fue mi salvación.`, salmo: `Exodo 15, 1-4. 8-13. 17-18
 Cantaré al Señor, sublime es su victoria,
@@ -172,6 +186,8 @@ El Señor reina por siempre jamás.
 Gloria al Padre, y al Hijo, y al Espíritu Santo.
 Como era en el principio, ahora y siempre,
 por los siglos de los siglos. Amén.
+
+Ant: Mi fuerza y mi poder es el Señor, él fue mi salvación.
 ` },
         { antifona: `Alabad al Señor, todas las naciones.`, salmo: `Salmo 116
 Alabad al Señor, todas las naciones,
@@ -183,6 +199,8 @@ su fidelidad dura por siempre.
 Gloria al Padre, y al Hijo, y al Espíritu Santo.
 Como era en el principio, ahora y siempre,
 por los siglos de los siglos. Amén.
+
+Ant: Alabad al Señor, todas las naciones.
 ` }
       ],
       lecturaBreve: `Hb 13, 7-9a
@@ -195,7 +213,7 @@ Acordaos de vuestros dirigentes, que os anunciaron la palabra de Dios; fijaos en
 ℣. Gloria al Padre, y al Hijo, y al Espíritu Santo.
 ℟. Sobre tus murallas, Jerusalén, he colocado centinelas.
 `,
-      canticoEvangelico: { antifona: `No seréis vosotros los que habléis, el Espíritu de vuestro Padre hablará por vosotros.`, texto: `Se hace la señal de la cruz mientras se proclama:
+      canticoEvangelico: { antifona: `Ant: No seréis vosotros los que habléis, el Espíritu de vuestro Padre hablará por vosotros.`, texto: `Se hace la señal de la cruz mientras se proclama:
 Bendito sea el Señor, Dios de Israel,
 porque ha visitado y redimido a su pueblo,
 suscitándonos una fuerza de salvación
@@ -231,6 +249,8 @@ por el camino de la paz.
 Gloria al Padre, y al Hijo, y al Espíritu Santo.
 Como era en el principio, ahora y siempre,
 por los siglos de los siglos. Amén.
+
+Ant: No seréis vosotros los que habléis, el Espíritu de vuestro Padre hablará por vosotros.
 ` },
       preces: `Demos gracias a Cristo, el buen Pastor que entregó la vida por sus ovejas, y supliquémosle, diciendo:
 Apacienta a tu pueblo, Señor.
@@ -265,17 +285,143 @@ y líbranos del mal.
 `
     },
     completas: {
-      examenConciencia: ``,
-      himno: ``,
+      invocacion: `Se hace la señal de la cruz mientras se dice:
+℣. Dios mío, ven en mi auxilio. 
+℟. Señor, date prisa en socorrerme. 
+℣. Gloria al Padre, y al Hijo, y al Espíritu Santo. 
+℟. Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén. Aleluya. 
+`,
+      examenConciencia: `Hermanos: Llegados al fin de esta jornada que Dios nos ha concedido, reconozcamos humildemente nuestros pecados. 
+Todos examinan en silencio su conciencia. Después se prosigue con una de las fórmulas siguientes:
+
+Yo confieso ante Dios todopoderoso y ante vosotros, hermanos, que he pecado mucho de pensamiento, palabra, obra y omisión. 
+Por mi culpa, por mi culpa, por mi gran culpa. 
+Por eso ruego a santa María, siempre Virgen, a los ángeles, a los santos y a vosotros, hermanos, que intercedáis por mí ante Dios, nuestro Señor. 
+Si preside la celebración un ministro, él solo dice la conclusión siguiente; en caso contrario, la dicen todos: 
+℣. Dios todopoderoso tenga misericordia de nosotros, perdone nuestros pecados y nos lleve a la vida eterna. 
+
+℟. Amén.
+`,
+      himno: `El sueño, hermano de la muerte,
+a su descanso nos convida;
+guárdanos tú, Señor, de suerte
+que despertemos a la vida.
+
+Tu amor nos guía y nos reprende
+y por nosotros se desvela,
+del enemigo nos defiende
+y, mientras dormimos, nos vela.
+
+Te ofrecemos, humildemente,
+dolor, trabajo y alegría; 
+nuestra plegaria balbuciente:
+«Gracias, Señor, por este día.»
+
+Recibe, Padre, la alabanza 
+del corazón que en ti confía 
+y alimenta nuestra esperanza
+de amanecer a tu gran Día.
+
+Gloria a Dios Padre, que nos hizo, 
+gloria a Dios Hijo Salvador, 
+gloria al Espíritu divino:
+tres Personas y un solo Dios. Amén.
+`,
       salmodia: [
-        { antifona: ``, salmo: `` },
-        { antifona: ``, salmo: `` }
+        { antifona: `Ant. Ten piedad de mí, Señor, y escucha mi oración.`, salmo: `Salmo 4
+Escúchame cuando te invoco, Dios, defensor mío;
+tú que en el aprieto me diste anchura,
+ten piedad de mí y escucha mi oración.
+
+Y vosotros, ¿hasta cuándo ultrajaréis mi honor,
+amaréis la falsedad y buscaréis el engaño?
+Sabedlo: el Señor hizo milagros en mi favor,
+y el Señor me escuchará cuando lo invoque.
+
+Temblad y no pequéis,
+reflexionad en el silencio de vuestro lecho;
+ofreced sacrificios legítimos
+y confiad en el Señor.
+
+Hay muchos que dicen: "¿Quién nos hará ver la dicha,
+si la luz de tu rostro ha huido de nosotros?"
+
+Pero tú, Señor, has puesto en mi corazón más alegría
+que si abundara en trigo y en vino.
+
+En paz me acuesto y en seguida me duermo,
+porque tú sólo, Señor, me haces vivir tranquilo.
+
+Gloria al Padre, y al Hijo, y al Espíritu Santo.
+Como era en el principio, ahora y siempre,
+por los siglos de los siglos. Amén.
+Ant. Ten piedad de mí, Señor, y escucha mi oración.
+` },
+        { antifona: `Ant. Durante la noche, bendecid al Señor.`, salmo: `Salmo 133
+Y ahora bendecid al Señor,
+los siervos del Señor,
+los que pasáis la noche
+en la casa del Señor.
+
+Levantad las manos hacia el santuario
+y bendecid al Señor.
+
+El Señor te bendiga desde Sión,
+el que hizo cielo y tierra.
+
+Gloria al Padre, y al Hijo, y al Espíritu Santo.
+Como era en el principio, ahora y siempre,
+por los siglos de los siglos. Amén.
+Ant. Durante la noche, bendecid al Señor.
+` }
       ],
-      lecturaBreve: ``,
-      canticoEvangelico: { antifona: ``, texto: `` },
-      oracion: ``,
-      bendicion: ``,
-      antifonaFinalVirgen: ``
+      lecturaBreve: `Dt 6, 4-7
+Escucha, Israel: El Señor, nuestro Dios, es solamente uno. Amarás al Señor, tu Dios, con todo el corazón, con toda el alma, con todas las fuerzas. Las palabras que hoy te digo quedarán en tu memoria, se las repetirás a tus hijos y hablarás de ellas estando en casa y yendo de camino, acostado y levantado.
+`,
+      responsorio: `℣. A tus manos, Señor, * encomiendo mi espíritu.
+℟. A tus manos, Señor, encomiendo mi espíritu.
+℣. Tú, el Dios leal, nos librarás.
+℟. Encomiendo mi espíritu.
+℣. Gloria al Padre, y al Hijo, y al Espíritu Santo.
+℟. A tus manos, Señor, encomiendo mi espíritu.
+`,
+      canticoEvangelico: { antifona: `Ant. Sálvanos, Señor, despiertos, protégenos mientras dormimos, para que velemos con Cristo y descansemos en paz.`, texto: `Se hace la señal de la cruz mientras se proclama:
+
+Ahora, Señor, según tu promesa, 
+puedes dejar a tu siervo irse en paz.
+
+Porque mis ojos han visto a tu Salvador, 
+a quien has presentado ante todos los pueblos:
+
+luz para alumbrar a las naciones
+y gloria de tu pueblo Israel.
+
+Gloria al Padre, y al Hijo, y al Espíritu Santo.
+Como era en el principio, ahora y siempre, 
+por los siglos de los siglos. Amén.
+Ant. Sálvanos, Señor, despiertos, protégenos mientras dormimos, para que velemos con Cristo y descansemos en paz.
+` },
+      oracion: `Oremos:
+Guárdanos, Señor, durante esta noche y haz que mañana, ya al clarear el nuevo día, la celebración del domingo nos llene con la alegría de la resurrección de tu Hijo. Que vive y reina por los siglos de los siglos.
+℟. Amén.
+`,
+      bendicion: `Se hace la señal de la cruz mientras se dice:
+℣. El Señor todopoderoso nos conceda una noche tranquila y una muerte santa. 
+℟. Amén.
+`,
+      antifonaFinalVirgen: `Dios te salve, Reina y Madre de misericordia,
+vida, dulzura y esperanza nuestra;
+Dios te salve.
+
+A Ti llamamos los desterrados hijos de Eva;
+a Ti suspiramos, gimiendo y llorando, en este valle de lágrimas.
+Ea, pues, Señora, abogada nuestra,
+vuelve a nosotros esos tus ojos misericordiosos;
+y después de este destierro muéstranos a Jesús,
+fruto bendito de tu vientre.
+
+¡Oh clementísima, oh piadosa, oh dulce siempre Virgen María!
+`
     }
   },
   dia2: {
