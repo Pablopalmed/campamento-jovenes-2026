@@ -26,6 +26,7 @@ function laudesVacio() {
 
 function completasVacio() {
   return {
+    invocacion: '',
     examenConciencia: '',
     himno: '',
     salmodia: [
@@ -33,6 +34,7 @@ function completasVacio() {
       { antifona: '', salmo: '' }
     ],
     lecturaBreve: '',
+    responsorio: '',
     canticoEvangelico: { antifona: '', texto: '' },
     oracion: '',
     bendicion: '',
