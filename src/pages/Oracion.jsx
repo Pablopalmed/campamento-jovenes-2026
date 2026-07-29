@@ -120,6 +120,10 @@ export default function Oracion() {
           oracionDia?.completas ? (
             <div className="tarjeta">
               <div className="bloque-oracion">
+                <h3>Invocación</h3>
+                {oracionDia.completas.invocacion ? <p>{oracionDia.completas.invocacion}</p> : <Vacio />}
+              </div>
+              <div className="bloque-oracion">
                 <h3>Examen de conciencia</h3>
                 {oracionDia.completas.examenConciencia ? <p>{oracionDia.completas.examenConciencia}</p> : <Vacio />}
               </div>
@@ -131,6 +135,10 @@ export default function Oracion() {
               <div className="bloque-oracion">
                 <h3>Lectura breve</h3>
                 {oracionDia.completas.lecturaBreve ? <p>{oracionDia.completas.lecturaBreve}</p> : <Vacio />}
+              </div>
+              <div className="bloque-oracion">
+                <h3>Responsorio</h3>
+                {oracionDia.completas.responsorio ? <p>{oracionDia.completas.responsorio}</p> : <Vacio />}
               </div>
               <div className="bloque-oracion">
                 <h3>Cántico de Simeón</h3>
