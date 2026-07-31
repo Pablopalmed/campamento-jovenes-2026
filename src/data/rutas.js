@@ -1,8 +1,8 @@
-// Rutas del campamento. La ruta 3 (dia7) queda pendiente de rellenar.
+// Rutas del campamento. La ruta 3 (dia7) queda pendiente de estadisticas y Wikiloc.
 export const rutas = [
   {
     id: 'ruta-1',
-    dia: 'dia3',
+    dia: 'dia5',
     nombre: 'Ruta de las Tres Cascadas de Ardonés (Cerler-Pirineo Aragonés)',
     distancia: '6,86 km',
     tipoRuta: 'Circular',
@@ -15,7 +15,7 @@ export const rutas = [
   },
   {
     id: 'ruta-2',
-    dia: 'dia5',
+    dia: 'dia3',
     nombre: 'Portillón de Benasque desde Llanos del Hospital',
     distancia: '12,22 km',
     tipoRuta: 'Circular',
@@ -29,7 +29,7 @@ export const rutas = [
   {
     id: 'ruta-3',
     dia: 'dia7',
-    nombre: '',
+    nombre: 'Aigualluts',
     distancia: '',
     tipoRuta: '',
     desnivelPositivo: '',
