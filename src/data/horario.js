@@ -113,6 +113,21 @@ export const horario = {
     { hora: '23:00', actividad: 'COMPLETAS', lugar: '' }
   ],
   dia7: [
+    { hora: '8:30', actividad: 'LAUDES', lugar: '' },
+    { hora: '9:00', actividad: 'DESAYUNO', lugar: '' },
+    { hora: '9:30', actividad: 'SALIDA BUS', lugar: '' },
+    { hora: '10:30', actividad: 'KAYAK', lugar: '' },
+    { hora: '12:30', actividad: 'BUS A BENASQUE', lugar: '' },
+    { hora: '18:00', actividad: 'VUELTA BUS', lugar: '' },
+    { hora: '18:30', actividad: 'DUCHA', lugar: '' },
+    { hora: '19:30', actividad: 'CATEQUESIS', lugar: '' },
+    { hora: '20:00', actividad: 'TIEMPO DE REFLEXIÓN PERSONAL', lugar: '' },
+    { hora: '20:30', actividad: 'REUNIÓN', lugar: '' },
+    { hora: '21:00', actividad: 'CENA', lugar: '' },
+    { hora: '22:00', actividad: 'ACTIVIDAD NOCHE', lugar: '' },
+    { hora: '23:00', actividad: 'COMPLETAS', lugar: '' }
+  ],
+  dia8: [
     { hora: '7:00', actividad: 'LAUDES', lugar: '' },
     { hora: '7:30', actividad: 'DESAYUNO', lugar: '' },
     { hora: '8:00', actividad: 'SALIDA BUS', lugar: '' },
@@ -130,21 +145,7 @@ export const horario = {
     { hora: '22:00', actividad: 'ACTIVIDAD NOCHE', lugar: '' },
     { hora: '23:00', actividad: 'COMPLETAS', lugar: '' }
   ],
-  dia8: [
-    { hora: '8:30', actividad: 'LAUDES', lugar: '' },
-    { hora: '9:00', actividad: 'DESAYUNO', lugar: '' },
-    { hora: '9:30', actividad: 'SALIDA BUS', lugar: '' },
-    { hora: '10:30', actividad: 'KAYAK', lugar: '' },
-    { hora: '12:30', actividad: 'BUS A BENASQUE', lugar: '' },
-    { hora: '18:00', actividad: 'VUELTA BUS', lugar: '' },
-    { hora: '18:30', actividad: 'DUCHA', lugar: '' },
-    { hora: '19:30', actividad: 'CATEQUESIS', lugar: '' },
-    { hora: '20:00', actividad: 'TIEMPO DE REFLEXIÓN PERSONAL', lugar: '' },
-    { hora: '20:30', actividad: 'REUNIÓN', lugar: '' },
-    { hora: '21:00', actividad: 'CENA', lugar: '' },
-    { hora: '22:00', actividad: 'ACTIVIDAD NOCHE', lugar: '' },
-    { hora: '23:00', actividad: 'COMPLETAS', lugar: '' }
-  ],
+  
   dia9: [
     { hora: '8:30', actividad: 'LAUDES', lugar: '' },
     { hora: '9:00', actividad: 'DESAYUNO', lugar: '' },
